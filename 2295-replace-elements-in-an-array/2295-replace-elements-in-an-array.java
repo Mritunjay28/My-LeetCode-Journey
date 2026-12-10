@@ -7,10 +7,10 @@ class Solution {
 
         for(int i=0;i<operations.length;i++){
             int x = map.get(operations[i][0]);
-            map.remove(operations[i][0]);
-            map.put(operations[i][1],x);
+           // map.remove(operations[i][0]);
+           
             nums[x] = operations[i][1];
-
+            map.put(operations[i][1],x);
         }
 
         return nums;
